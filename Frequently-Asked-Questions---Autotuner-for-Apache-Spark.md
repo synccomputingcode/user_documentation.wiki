@@ -3,6 +3,11 @@
 ### Why would someone use the Autotuner for Apache Spark?
 When choosing Spark Configuration and Infrastructure options to optimally run a job, developers are faced with endless combinations of options, making it impossible to select the correct combination each time, leading to failed jobs, increased cost, and reduced performance. The Sync Autotuner for Apache Spark predicts cost and runtime across thousands of possible combinations, solving this problem in seconds. 
 
+### How is this autotuner better than previous solutions?
+* Most other solutions recommend tuning of single parameters. Each Autotuner prediction is a combination of infrastructure and application configuration parameters, and takes into account the interrelationships between parameters and how that can impact cost and runtime. 
+* We just need 1 log to give you better performance, other solutions require many runs to train their models.
+* We provide many recommendations which result in different runtime and cost values, users can choose what works for them.  Other solutions give you just 1 option with unclear runtime/cost impact.
+
 ### What platforms does the Autotuner work with?
 The Autotuner Beta supports Apache Spark running on AWS EMR. This does not yet include EKS or Serverless support. We will soon be launching support for Databricks on AWS. 
 
@@ -11,9 +16,6 @@ To run the autotuner, we need cluster information with an associated Spark Event
 
 ### How long does it take to get results back?
 This depends on the size of your log file, but most of the time results are returned in less than 10 minutes. We are working on speeding this up so results are in seconds. 
-
-### How is this autotuner better than previous solutions?
-Most other solutions recommend tuning of single parameters. Each Autotuner prediction is a combination of infrastructure and application configuration parameters, and takes into account the interrelationships between parameters and how that can impact cost and runtime. 
 
 ### How long are the recommended configurations valid for?
 Many elements can change daily in a data pipeline such as data size, data skew, the code itself, spot pricing, and spot availability.  Because of this, we recommend running the autotuner right before you run your real job, to avoid any parameters from aging. Eventually, the autotuner is meant to be run every time your production Spark job runs.
