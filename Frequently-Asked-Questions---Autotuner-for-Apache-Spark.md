@@ -36,6 +36,9 @@ The user API is under development, and we anticipate having it available soon!
 ### There was an error when submitting my cluster config and/or log information, what do I do?
 Please email support@synccomputing.com, or open an issue: https://github.com/synccomputingcode/user_documentation/issues
 
+### My Spark event logs contain sensitive data that I do not want to share outside my organization, what are my options? 
+We have an open source log parser that will remove sensitive information, and only include the info that our Autotuner needs. You can access the parser here: https://github.com/synccomputingcode/spark_log_parser
+
 ### Can I just implement a few of the recommendations, or do I need to implement all of them?
 Each configuration in a recommendation must be implemented as given to achieve the predicted results. They should not be considered independent recommendations.
 
