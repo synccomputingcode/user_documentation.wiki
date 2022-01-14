@@ -27,6 +27,9 @@ Currently we assume that you would use on demand for Master or Driver nodes, and
 ## How do you take into account spot frequency of interruption in your predictions? 
 We check this at runtime, and won't recommend highly interruptible instance types. This is one of the reasons you should run the Autotuner as close to your job run as possible, as these rates change frequently. 
 
+## Do you have an API?
+The user API is under development, and we anticipate having it available soon! 
+
 
 # Troubleshooting
 
