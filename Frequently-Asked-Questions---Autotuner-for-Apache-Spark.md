@@ -1,6 +1,6 @@
 # General
 
-## Why would someone use the Autotuner for Apache Spark?
+### Why would someone use the Autotuner for Apache Spark?
 When choosing Spark Configuration and Infrastructure options to optimally run a job, developers are faced with endless combinations of options, making it impossible to select the correct combination each time, leading to failed jobs, increased cost, and reduced performance. The Sync Autotuner for Apache Spark predicts cost and runtime across thousands of possible combinations, solving this problem in seconds. 
 
 ## What platforms does the Autotuner work with?
