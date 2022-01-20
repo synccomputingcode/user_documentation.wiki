@@ -1,4 +1,15 @@
-Obtaining cluster and Apache Spark configuration recommendations requires the Apache Spark event logs.  To enable storing the event logs to an accessible Google cloud storage requires adding specific properties during cluster creation.  
+Obtaining cluster and Apache Spark configuration recommendations requires the cluster information and the Apache Spark event logs.  
+
+### Collecting cluster information
+The GCP gcloud command line utility can provide the necessary dataproc cluster information.  See example command below:
+`gcloud dataproc clusters describe {my_cluster} --region=us-central1`
+
+See guidance in GCP documentation [here](https://cloud.google.com/sdk/gcloud/reference/dataproc/clusters/describe).
+
+
+
+### Enabling event log storage
+To enable storing the event logs to an accessible Google cloud storage requires adding specific properties during cluster creation.  
 
 Example below is using the gcloud command line:  
 ```
