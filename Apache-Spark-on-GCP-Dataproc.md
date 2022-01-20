@@ -1,6 +1,4 @@
-Obtaining cluster and Apache Spark configuration recommendations requires the Apache Spark event logs.
-
-To enable storing the event logs to an accessible Google cloud storage requires adding specific properties during cluster creation.  
+Obtaining cluster and Apache Spark configuration recommendations requires the Apache Spark event logs.  To enable storing the event logs to an accessible Google cloud storage requires adding specific properties during cluster creation.  
 
 Example below is using the gcloud command line:  
 ```
