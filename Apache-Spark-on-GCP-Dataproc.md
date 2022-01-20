@@ -8,7 +8,7 @@ gcloud dataproc clusters create {cluster-name} \
     --image-version={version} \
     --enable-component-gateway \
     --properties='dataproc:job.history.to-gcs.enabled=true,
-spark:spark.history.fs.logDirectory=gs://{bucket-name}/{directory-name}/spark-job-history,
+spark:spark.history.fs.logDirectory=gs://{bucket-name}/{directory}/spark-job-history,
 spark:spark.eventLog.dir=gs://{bucket-name}/{directory}/spark-job-history'
 ```
 
