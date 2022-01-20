@@ -13,7 +13,7 @@ spark:spark.history.fs.logDirectory=gs://{bucket-name}/{directory}/spark-job-his
 spark:spark.eventLog.dir=gs://{bucket-name}/{directory}/spark-job-history'
 ```
 
-If the Dataproc REST API is employed, the an example snippet below in the cluster 
+If the Dataproc REST API is employed, the parameters are set under "softwareConfig".  See example snippet below.
 ```
     "softwareConfig": {
         "properties": {
@@ -22,4 +22,8 @@ If the Dataproc REST API is employed, the an example snippet below in the cluste
         }
     }
 ```
+
+After an Apache Spark job completes on a GCP Dataproc cluster, the event log can be found in the `spark.eventLog.dir` Google cloud storage location.  The log typically is named `application_{numeric identifier}`
+
+
 See guidance in GCP Dataproc documentation [here](https://cloud.google.com/dataproc/docs/concepts/jobs/history-server#set_up_a_job_cluster).
