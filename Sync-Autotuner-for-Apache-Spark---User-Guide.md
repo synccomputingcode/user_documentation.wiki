@@ -8,7 +8,7 @@ Below is a guide to help you through receiving a set of predictions from the Syn
 
 ![add cluster info](https://user-images.githubusercontent.com/1730755/149559816-c6fe70b6-b4e8-4133-b11f-17b3ef6eb345.png)
 
-3. Upload your Spark log file. If you aren't sure how to access the correct Spark Event Logs, see guidance here: https://github.com/synccomputingcode/client_tools
+3. Upload your Spark log file. The Autotuner supports compressed (.tar.gz, .gz, .zip) and uncompressed logs. If you aren't sure how to access the correct Spark Event Logs, see guidance here: https://github.com/synccomputingcode/client_tools
 
 ![upload log file](https://user-images.githubusercontent.com/1730755/149559815-960f277b-73e7-443f-83c3-26eabba36143.png)
 
