@@ -1,14 +1,14 @@
 
 # Collecting Spark Event Logs  
 
-The only way to get the Spark History Server event logs is to enable the cluster log delivery.  In other words, if it is not turned on, you would have to update the settings on your jobs/clusters to enable it.  
+Obtaining the Spark History Server event logs requires enabling the cluster log delivery.  In other words, if it is not turned on, you would have to update the settings on your jobs/clusters to enable it.  
 
-There are two ways to do so as hinted in the Databricks docs (https://docs.databricks.com/clusters/configure.html#cluster-log-delivery-1).  
+There are two ways to do so as hinted in the Databricks [docs](https://docs.databricks.com/clusters/configure.html#cluster-log-delivery-1).  
 
 1. Through the console by setting the Cluster Log Path, with either an s3 or dbfs destination, under Advanced Options
 image.png  
 
-2.  Or with an insertion to the new cluster entry of the cluster config json that is used to create clusters.  I believe you folks mention you use this method.  It would be akin to inserting something like the below.
+2.  Or with an insertion to the new cluster entry of the cluster config json that is used to create clusters.  It would be akin to inserting something like the below.  To save to s3 involves replacing the below `dbfs` parameter with an `s3` parameter.
 
 ```
 "cluster_log_conf": {
@@ -18,6 +18,6 @@ image.png
     }
 ```
 
-For example, the relevant event log file in the path below.  The parts in blue may vary from job to job.
+For example, the relevant event log file in the path below.  The parts in {} may vary from job to job
 
-dbfs:/cluster-logs/0930-211444-wrapt500/eventlog/0930-211444-wrapt500_10_193_249_135/5679826758380769330/eventlog
+dbfs:/cluster-logs/{cluster_job_identifier}/eventlog/{another_cluster_job_identifier}/{numeric_identifier}/eventlog
