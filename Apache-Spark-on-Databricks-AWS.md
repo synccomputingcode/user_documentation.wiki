@@ -19,4 +19,4 @@ There are two ways to do so as hinted in the Databricks [docs](https://docs.data
 
 For example, the relevant event log file in the path below.  The parts in {} may vary from job to job
 
-dbfs:/cluster-logs/{cluster_job_identifier}/eventlog/{another_cluster_job_identifier}/{numeric_identifier}/eventlog
+`dbfs:/cluster-logs/{cluster_job_identifier}/eventlog/{another_cluster_job_identifier}/{numeric_identifier}/eventlog`
