@@ -10,12 +10,14 @@ image.png
 
 2.  Or with an insertion to the new cluster entry of the cluster config json that is used to create clusters.  I believe you folks mention you use this method.  It would be akin to inserting something like the below.
 
-```"cluster_log_conf": {
+```
+"cluster_log_conf": {
         "dbfs": {
             "destination": "dbfs:/cluster-logs"
         }
-    }```
+    }
+```
 
-I ran a job with the above destination and found the relevant event log file in the path below.  The parts in blue may vary from job to job.
+For example, the relevant event log file in the path below.  The parts in blue may vary from job to job.
 
 dbfs:/cluster-logs/0930-211444-wrapt500/eventlog/0930-211444-wrapt500_10_193_249_135/5679826758380769330/eventlog
