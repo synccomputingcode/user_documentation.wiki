@@ -1,5 +1,5 @@
 
-# Collecting Spark Event Logs  
+### Collecting Spark Event Logs  
 
 Obtaining the Spark History Server event logs requires enabling the cluster log delivery.  In other words, if it is not turned on, you would have to update the settings on your jobs/clusters to enable it.  
 
