@@ -24,9 +24,26 @@ For s3, it may look like:
         }
     }
 ```
-For Google Cloud Storage, it may look like:
+For Azure Blob Storage, it may look like:
+```
+"cluster_log_conf": {
+        "wasb": {
+            "destination": "wasbs://cluster-logs"
+        }
+    }
+```
 
+For Google Cloud Storage, it may look like:
+```
+"cluster_log_conf": {
+        "gs": {
+            "destination": "gs://cluster-logs"
+        }
+    }
+```
 
 For example, the relevant event log file(s) in the path below.  The parts in {} may vary from job to job.  There may be more than one event log file associated with one job run.
 
 `dbfs:/cluster-logs/{cluster_job_identifier}/eventlog/{another_cluster_job_identifier}/{numeric_identifier}/`
+
+Keep in mind that when storing to cloud storage, the destination needs to be in the same region as the cluster and the appropriate permissions of the destination need to be enabled for the Databricks IAM role.
