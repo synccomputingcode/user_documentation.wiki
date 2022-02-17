@@ -27,6 +27,6 @@ For s3, it may look like:
 For Google Cloud Storage, it may look like:
 
 
-For example, the relevant event log file in the path below.  The parts in {} may vary from job to job
+For example, the relevant event log file(s) in the path below.  The parts in {} may vary from job to job.  There may be more than one event log file associated with one job run.
 
-`dbfs:/cluster-logs/{cluster_job_identifier}/eventlog/{another_cluster_job_identifier}/{numeric_identifier}/eventlog`
+`dbfs:/cluster-logs/{cluster_job_identifier}/eventlog/{another_cluster_job_identifier}/{numeric_identifier}/`
