@@ -5,9 +5,9 @@ Obtaining the Spark History Server event logs requires enabling the cluster log 
 
 There are two ways to do so as hinted in the Databricks documentation.  See Databricks guidance for [AWS](https://docs.databricks.com/clusters/configure.html#cluster-log-delivery-1), [Azure](https://docs.microsoft.com/en-us/azure/databricks/clusters/configure#cluster-log-delivery) and [GCP](https://docs.gcp.databricks.com/clusters/configure.html#cluster-log-delivery-1).
 
-1. Through the console by setting the Cluster Log Path, with either an dbfs or s3 / google cloud storage / Azure blob storage destination, under Advanced Options.
+1. Through the console by setting the Cluster Log Path, with either a location in dbfs or the platform's cloud storage (AWS s3, Google Cloud storage, or Azure Blob Storage destination) under Advanced Options.
 
-2. Or with an insertion to the new cluster entry of the cluster config json that is used to create clusters.  It would be akin to inserting something like the below.  To save to s3 involves replacing the below `dbfs` parameter with an `s3` parameter.
+2. Or with an insertion to the new cluster entry of the cluster config json that is used to create clusters.  It would be akin to inserting something like the below for dbfs.  
 
 ```
 "cluster_log_conf": {
@@ -16,6 +16,16 @@ There are two ways to do so as hinted in the Databricks documentation.  See Data
         }
     }
 ```
+For s3, it may look like:
+```
+"cluster_log_conf": {
+        "s3": {
+            "destination": "s3://cluster-logs"
+        }
+    }
+```
+For Google Cloud Storage, it may look like:
+
 
 For example, the relevant event log file in the path below.  The parts in {} may vary from job to job
 
