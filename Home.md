@@ -9,7 +9,5 @@
 
 ## [Frequently Asked Questions](https://github.com/synccomputingcode/user_documentation/wiki/Frequently-Asked-Questions---Autotuner-for-Apache-Spark)
 
-## [Submit an Issue](https://github.com/synccomputingcode/user_documentation/issues)
-
 ## [Get Help](mailto:support@synccomputing.com)
 
