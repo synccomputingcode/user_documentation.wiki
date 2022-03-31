@@ -2,7 +2,7 @@
 
 ## [User Guide - Apache Spark on EMR](https://github.com/synccomputingcode/user_documentation/wiki/Sync-Autotuner-for-Apache-Spark---User-Guide)
 
-## [User Guide - Databricks on AWS (coming soon)](https://github.com/synccomputingcode/user_documentation/wiki/Sync-Autotuner-for-Databricks-on-AWS---User-Guide)
+## [User Guide - Databricks on AWS](https://github.com/synccomputingcode/user_documentation/wiki/Sync-Autotuner-for-Databricks-on-AWS---User-Guide)
 
 
 
