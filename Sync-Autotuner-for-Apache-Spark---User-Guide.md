@@ -1,8 +1,8 @@
 Below is a guide to help you through receiving a set of predictions from the Sync Autotuner for Apache Spark. The below assumes you have registered as a user, and been granted free trial access.
 
-1. Select "Load my own" from the "Start" tab. This will bring you to the screen where you can provide input data to the Autotuner. 
+1. Select the Spark on EMR tile from the "Start" tab. This will bring you to the screen where you can provide input data to the Autotuner. 
 
-![Load my own](https://user-images.githubusercontent.com/1730755/149559908-7f3741bb-3873-45dd-82a3-4c0ac2025993.png)
+![Spark on AWS](https://user-images.githubusercontent.com/1730755/160964454-83f2b444-f20b-4962-9650-9a60d32fd5a1.png)
 
 2. Add your cluster information in JSON format. If you aren't sure how to gather the cluster info, guidance is provided at: https://github.com/synccomputingcode/client_tools
 
@@ -16,7 +16,7 @@ Below is a guide to help you through receiving a set of predictions from the Syn
 
 ![predictions running](https://user-images.githubusercontent.com/1730755/149559814-26b567ba-23ae-4442-8099-b334312c184b.png)
 
-5. When processing is complete, you will be forwarded to the analyzer page to see your Autotuner prediction results. To quickly select a new configuration for your job, you can pick either the Performance, Balanced, or Economy options. If you want to pick a custom configuration, each dot on the graph is a possible configuration with an associated cost and runtime. You can compare that to your current configuration, which is represented by the back dot on the graph. 
+5. When processing is complete, you will be forwarded to your Autotuner prediction results. To quickly select a new configuration for your job, you can pick either the Performance, Balanced, or Economy options. If you want to pick a custom configuration, each dot on the graph is a possible configuration with an associated cost and runtime. You can compare that to your current configuration, which is represented by the back dot on the graph. 
 
 ![prediction results](https://user-images.githubusercontent.com/1730755/149559812-97e20c70-b96f-4e27-86bb-b244aeeabc4d.png)
 
