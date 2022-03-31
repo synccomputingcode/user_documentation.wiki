@@ -12,7 +12,7 @@ Below is a guide to help you through receiving a set of predictions from the Syn
 
 ![upload log file](https://user-images.githubusercontent.com/1730755/160964459-252c14bd-93e3-44e1-b6e6-e31743b64eee.png)
 
-4. Once the cluster information is added, and the log file is uploaded, the Autotuner will begin the process of creating cost and runtime predictions across various Spark configurations and AWS infrastructure. If you want, you can close your browser at this point and you will receive an email when the predictions are complete. If you receive an error at this stage, please email support@synccomputing.com for assistance. 
+4. Once the compute type is added, and the log file is uploaded, the Autotuner will begin the process of creating cost and runtime predictions across various Spark configurations and AWS infrastructure. If you want, you can close your browser at this point and you will receive an email when the predictions are complete. If you receive an error at this stage, please email support@synccomputing.com for assistance. 
 
 ![predictions running](https://user-images.githubusercontent.com/1730755/149559814-26b567ba-23ae-4442-8099-b334312c184b.png)
 
