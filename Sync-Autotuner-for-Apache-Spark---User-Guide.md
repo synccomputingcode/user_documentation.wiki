@@ -2,7 +2,7 @@ Below is a guide to help you through receiving a set of predictions from the Syn
 
 1. Select the Spark on EMR tile from the "Start" tab. This will bring you to the screen where you can provide input data to the Autotuner. 
 
-![Spark on AWS](https://user-images.githubusercontent.com/1730755/160964454-83f2b444-f20b-4962-9650-9a60d32fd5a1.png)
+<img width="500" alt="start-page" src="https://user-images.githubusercontent.com/1730755/161113524-bf71939d-eefe-4f73-9c99-d0599f15f1bb.png">
 
 2. Add your cluster information in JSON format. If you aren't sure how to gather the cluster info, guidance is provided at: https://github.com/synccomputingcode/client_tools
 
