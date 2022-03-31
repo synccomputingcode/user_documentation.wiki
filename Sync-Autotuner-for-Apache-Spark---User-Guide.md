@@ -5,6 +5,7 @@ Below is a guide to help you through receiving a set of predictions from the Syn
 <img width="500" alt="start-page" src="https://user-images.githubusercontent.com/1730755/161113524-bf71939d-eefe-4f73-9c99-d0599f15f1bb.png">
 
 
+
 2. Add your cluster information in JSON format. If you aren't sure how to gather the cluster info, guidance is provided at: https://github.com/synccomputingcode/client_tools
 
 <img width="500" alt="emr-cluster" src="https://user-images.githubusercontent.com/1730755/161113473-ffd7872e-090e-4fb2-afc3-e4f40e029ef8.png">
