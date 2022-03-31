@@ -1,6 +1,6 @@
 # Sync Autotuner for Apache Spark
 
-## [User Guide](https://github.com/synccomputingcode/user_documentation/wiki/Sync-Autotuner-for-Apache-Spark---User-Guide)
+## [User Guide - Apache Spark on EMR](https://github.com/synccomputingcode/user_documentation/wiki/Sync-Autotuner-for-Apache-Spark---User-Guide)
 
 ## Accessing Autotuner Input Data
 > #### [Apache Spark on AWS EMR](https://github.com/synccomputingcode/client_tools)
