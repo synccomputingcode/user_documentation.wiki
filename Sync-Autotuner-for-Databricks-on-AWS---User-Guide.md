@@ -7,7 +7,7 @@ Below is a guide to help you through receiving a set of predictions from the Syn
 
 2. Select your AWS Compute Type. If you aren't sure, you can review the Databricks pricing page here: https://databricks.com/product/aws-pricing
 
-3. Upload your event log file. The Autotuner supports compressed (.tar.gz, .gz, .zip, .log) and uncompressed logs. If you have multiple rollover log files, please compress them into one file for upload. If you aren't sure how to access the correct Spark Event Logs, see guidance here: https://github.com/synccomputingcode/user_documentation/wiki/Apache-Spark-on-Databricks-(AWS,-Azure,-or--GCP)
+3. Upload your event log file. The Autotuner supports compressed (.gz, .zip) and uncompressed (no extension, or .log) logs for Databricks. If you have multiple rollover log files, please compress them into one .zip file for upload (you may .zip up multiple .gz files). If you aren't sure how to access the correct Spark Event Logs, see guidance here: https://github.com/synccomputingcode/user_documentation/wiki/Apache-Spark-on-Databricks-(AWS,-Azure,-or--GCP)
 
 <img width="500" alt="DB Input" src="https://user-images.githubusercontent.com/1730755/161113897-cf487594-f1af-4406-9b9f-42797dbed709.png">
 
