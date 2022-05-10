@@ -14,7 +14,7 @@ The Autotuner Beta supports Apache Spark running on AWS EMR, as well as Databric
 ### What information do you need from users?
 To run the autotuner, we need cluster information with an associated Spark Event log from the most recent successful job run. If you aren't sure how to access this information, please view our [User Documentation](https://github.com/synccomputingcode/user_documentation/wiki).
 
-### Why don't I see my event logs in the spark history server? 
+### Why can't I find my event logs? 
 Assure that you have spark.eventLog.enabled set to true for any jobs you are interested in optimizing. For more information, see: https://spark.apache.org/docs/latest/configuration.html
 
 ### How long does it take to get results back?
